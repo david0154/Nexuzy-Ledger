@@ -63,7 +63,7 @@ jobs:
         run: node scripts/build-staff-desktop.mjs ${{ matrix.target }}
 
       - name: Upload staff desktop packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: staff-${{ matrix.name }}
           path: |
@@ -80,7 +80,7 @@ jobs:
 
       - name: Upload main application ZIPs
         if: matrix.target == 'win'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: main-app
           path: |
